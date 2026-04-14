@@ -1,0 +1,8 @@
+services:
+  app:
+    container_name: url_shortener
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data:z
